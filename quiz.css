@@ -1,0 +1,33 @@
+body { margin:0; font-family: "Segoe UI", Tahoma, Arial, sans-serif; background:#f3f6fb; color:#172a3a; }
+.container { max-width: 1040px; margin: 28px auto; background:#fff; border-radius:12px; box-shadow:0 10px 24px rgba(0,0,0,.07); padding:28px; }
+#quiz-title { color:#0a3f88; margin:0 0 12px; text-align:center; letter-spacing:.5px; font-weight:800; }
+.section-title { font-weight:800; font-size:18px; margin: 18px 0 12px; color:#0d356a; }
+.part { margin: 16px 0 28px; padding: 16px; border:1px solid #e0e7f1; border-radius:10px; background:#fbfdff; }
+.part h3 { margin: 0 0 12px; color:#0e437e; font-size: 18px; font-weight:800; }
+.part .subtitle { color:#2b4a73; margin:0 0 8px; font-weight:600; }
+
+.match-wrap { margin-top:10px; }
+.match-table { width:100%; border-collapse: collapse; table-layout: fixed; }
+.match-table th, .match-table td { border:1px solid #9eb1c6; padding:8px 10px; vertical-align:top; font-size:15px; }
+.match-table th { background:#f0f5fb; text-align:center; font-weight:800; letter-spacing:.3px; }
+.match-table td { background:#fff; }
+
+.answers { display:grid; grid-template-columns: repeat(2, 1fr); gap:10px 18px; margin-top:12px; }
+.answer-row { display:flex; align-items:center; gap:8px; }
+.answer-row input[type=text] { padding:6px 8px; border:1px solid #c7d7e6; border-radius:6px; width: 64px; font-weight:700; text-transform: lowercase; }
+
+.item { margin: 10px 0; }
+.item input[type=text] { padding:6px 8px; border:1px solid #c7d7e6; border-radius:6px; width: 220px; }
+textarea { width:100%; min-height:74px; padding:10px; border:1px solid #c7d7e6; border-radius:8px; resize: vertical; font-size:15px; }
+.choices { color:#0a7; font-size: 14px; margin-bottom: 6px; }
+.correct { color:#118736; font-weight: 700; margin-left: 10px; }
+.wrong { color:#d22323; font-weight: 700; margin-left: 10px; }
+.hint { margin-top:10px; font-size:13px; color:#0a6; background:#eefbe5; padding:6px 8px; border-radius:6px; display:inline-block; }
+.actions { display:flex; gap:14px; align-items:center; margin-top:8px; }
+#submit-btn { background:#0a8888; color:#fff; padding:10px 22px; border:none; border-radius:8px; cursor:pointer; font-weight:800; box-shadow:0 2px 0 #066; }
+#submit-btn:disabled { background:#8bb; cursor:not-allowed; box-shadow:none; }
+.secondary { background:#eef3f9; color:#093; padding:8px 12px; border:none; border-radius:8px; cursor:pointer; font-weight:700; }
+.score { font-weight:800; color:#0a4f98; }
+.footer { font-size: 13px; color:#7a8aa3; }
+.loading { text-align:center; padding:40px 0; color:#456; }
+.dotted { border-top:1px dotted #b8c6d6; margin:16px 0; }
